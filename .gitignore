@@ -1,7 +1,9 @@
+.idea/
 Library/
 Temp/
 obj/
 build/
+export/
 *.sln
 *.csproj
 *.userprefs
